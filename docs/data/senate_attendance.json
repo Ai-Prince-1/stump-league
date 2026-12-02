@@ -1,6 +1,20 @@
 {
  "A000382": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 923,
+    "congress": 119,
+    "missed": 15,
+    "norm": 0.92,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -15,6 +29,20 @@
  },
  "A000383": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 214,
+    "congress": 119,
+    "missed": 0,
+    "norm": 1.0,
+    "total": 214
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -29,6 +57,20 @@
  },
  "B001230": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 937,
+    "congress": 119,
+    "missed": 1,
+    "norm": 0.995,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -43,6 +85,20 @@
  },
  "B001236": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 924,
+    "congress": 119,
+    "missed": 14,
+    "norm": 0.925,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -57,6 +113,20 @@
  },
  "B001243": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 882,
+    "congress": 119,
+    "missed": 56,
+    "norm": 0.701,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -71,6 +141,20 @@
  },
  "B001261": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 934,
+    "congress": 119,
+    "missed": 4,
+    "norm": 0.979,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -85,6 +169,20 @@
  },
  "B001267": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 856,
+    "congress": 119,
+    "missed": 82,
+    "norm": 0.563,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -99,6 +197,20 @@
  },
  "B001277": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 926,
+    "congress": 119,
+    "missed": 12,
+    "norm": 0.936,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -113,6 +225,20 @@
  },
  "B001288": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 890,
+    "congress": 119,
+    "missed": 48,
+    "norm": 0.744,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -127,6 +253,20 @@
  },
  "B001299": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 926,
+    "congress": 119,
+    "missed": 12,
+    "norm": 0.936,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -141,6 +281,20 @@
  },
  "B001303": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 928,
+    "congress": 119,
+    "missed": 10,
+    "norm": 0.947,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -155,6 +309,20 @@
  },
  "B001305": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 913,
+    "congress": 119,
+    "missed": 25,
+    "norm": 0.867,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -169,6 +337,20 @@
  },
  "B001319": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 909,
+    "congress": 119,
+    "missed": 29,
+    "norm": 0.845,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -183,6 +365,20 @@
  },
  "C000127": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 936,
+    "congress": 119,
+    "missed": 2,
+    "norm": 0.989,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -197,6 +393,20 @@
  },
  "C000880": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 927,
+    "congress": 119,
+    "missed": 11,
+    "norm": 0.941,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -211,6 +421,20 @@
  },
  "C001035": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 938,
+    "congress": 119,
+    "missed": 0,
+    "norm": 1.0,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -225,6 +449,20 @@
  },
  "C001047": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 921,
+    "congress": 119,
+    "missed": 17,
+    "norm": 0.909,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -239,6 +477,20 @@
  },
  "C001056": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 910,
+    "congress": 119,
+    "missed": 28,
+    "norm": 0.851,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -253,6 +505,20 @@
  },
  "C001075": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 878,
+    "congress": 119,
+    "missed": 60,
+    "norm": 0.68,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -267,6 +533,20 @@
  },
  "C001088": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 874,
+    "congress": 119,
+    "missed": 64,
+    "norm": 0.659,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -281,6 +561,20 @@
  },
  "C001095": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 923,
+    "congress": 119,
+    "missed": 15,
+    "norm": 0.92,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -295,6 +589,20 @@
  },
  "C001096": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 906,
+    "congress": 119,
+    "missed": 32,
+    "norm": 0.829,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -309,6 +617,20 @@
  },
  "C001098": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 891,
+    "congress": 119,
+    "missed": 47,
+    "norm": 0.749,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -323,6 +645,20 @@
  },
  "C001113": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 915,
+    "congress": 119,
+    "missed": 23,
+    "norm": 0.877,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -337,6 +673,20 @@
  },
  "C001114": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 914,
+    "congress": 119,
+    "missed": 24,
+    "norm": 0.872,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -351,6 +701,20 @@
  },
  "D000563": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 903,
+    "congress": 119,
+    "missed": 35,
+    "norm": 0.813,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -365,6 +729,20 @@
  },
  "D000618": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 912,
+    "congress": 119,
+    "missed": 26,
+    "norm": 0.861,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -379,6 +757,20 @@
  },
  "D000622": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 878,
+    "congress": 119,
+    "missed": 60,
+    "norm": 0.68,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -393,6 +785,20 @@
  },
  "E000295": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 914,
+    "congress": 119,
+    "missed": 24,
+    "norm": 0.872,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -407,6 +813,20 @@
  },
  "F000463": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 929,
+    "congress": 119,
+    "missed": 9,
+    "norm": 0.952,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -421,6 +841,20 @@
  },
  "F000479": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 878,
+    "congress": 119,
+    "missed": 60,
+    "norm": 0.68,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -436,7 +870,7 @@
  "G000359": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
-  "retrieved_at": "2026-11-06",
+  "retrieved_at": "2026-12-02",
   "source_url": "https://voteview.com/congress/senate/119",
   "value": {
    "cast": 794,
@@ -449,6 +883,20 @@
  },
  "G000386": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 914,
+    "congress": 119,
+    "missed": 24,
+    "norm": 0.872,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -463,6 +911,20 @@
  },
  "G000555": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 918,
+    "congress": 119,
+    "missed": 20,
+    "norm": 0.893,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -477,6 +939,20 @@
  },
  "G000574": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 820,
+    "congress": 119,
+    "missed": 118,
+    "norm": 0.371,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -491,6 +967,20 @@
  },
  "G000608": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 80,
+    "congress": 119,
+    "missed": 5,
+    "norm": 0.706,
+    "total": 85
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -505,6 +995,20 @@
  },
  "H000273": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 918,
+    "congress": 119,
+    "missed": 20,
+    "norm": 0.893,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -519,6 +1023,20 @@
  },
  "H000601": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 906,
+    "congress": 119,
+    "missed": 32,
+    "norm": 0.829,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -533,6 +1051,20 @@
  },
  "H001042": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 934,
+    "congress": 119,
+    "missed": 4,
+    "norm": 0.979,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -547,6 +1079,20 @@
  },
  "H001046": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 904,
+    "congress": 119,
+    "missed": 34,
+    "norm": 0.819,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -561,6 +1107,20 @@
  },
  "H001061": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 929,
+    "congress": 119,
+    "missed": 9,
+    "norm": 0.952,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -575,6 +1135,20 @@
  },
  "H001076": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 924,
+    "congress": 119,
+    "missed": 14,
+    "norm": 0.925,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -589,6 +1163,20 @@
  },
  "H001079": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 921,
+    "congress": 119,
+    "missed": 17,
+    "norm": 0.909,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -603,6 +1191,20 @@
  },
  "H001089": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 898,
+    "congress": 119,
+    "missed": 40,
+    "norm": 0.787,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -617,6 +1219,20 @@
  },
  "H001104": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 930,
+    "congress": 119,
+    "missed": 0,
+    "norm": 1.0,
+    "total": 930
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -631,6 +1247,20 @@
  },
  "J000293": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 925,
+    "congress": 119,
+    "missed": 13,
+    "norm": 0.931,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -645,6 +1275,20 @@
  },
  "J000312": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 897,
+    "congress": 119,
+    "missed": 39,
+    "norm": 0.792,
+    "total": 936
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -659,6 +1303,20 @@
  },
  "K000367": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 910,
+    "congress": 119,
+    "missed": 28,
+    "norm": 0.851,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -673,6 +1331,20 @@
  },
  "K000377": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 883,
+    "congress": 119,
+    "missed": 55,
+    "norm": 0.707,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -687,6 +1359,20 @@
  },
  "K000383": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 915,
+    "congress": 119,
+    "missed": 23,
+    "norm": 0.877,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -701,6 +1387,20 @@
  },
  "K000384": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 925,
+    "congress": 119,
+    "missed": 13,
+    "norm": 0.931,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -715,6 +1415,20 @@
  },
  "K000393": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 922,
+    "congress": 119,
+    "missed": 16,
+    "norm": 0.915,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -729,6 +1443,20 @@
  },
  "K000394": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 929,
+    "congress": 119,
+    "missed": 9,
+    "norm": 0.952,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -743,6 +1471,20 @@
  },
  "L000570": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 922,
+    "congress": 119,
+    "missed": 16,
+    "norm": 0.915,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -757,6 +1499,20 @@
  },
  "L000571": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 908,
+    "congress": 119,
+    "missed": 30,
+    "norm": 0.84,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -771,6 +1527,20 @@
  },
  "L000575": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 932,
+    "congress": 119,
+    "missed": 6,
+    "norm": 0.968,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -785,6 +1555,20 @@
  },
  "L000577": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 908,
+    "congress": 119,
+    "missed": 30,
+    "norm": 0.84,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -799,6 +1583,20 @@
  },
  "M000133": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 931,
+    "congress": 119,
+    "missed": 7,
+    "norm": 0.963,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -813,6 +1611,20 @@
  },
  "M000355": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 794,
+    "congress": 119,
+    "missed": 144,
+    "norm": 0.232,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -827,6 +1639,20 @@
  },
  "M000934": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 884,
+    "congress": 119,
+    "missed": 54,
+    "norm": 0.712,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -841,6 +1667,20 @@
  },
  "M001111": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 887,
+    "congress": 119,
+    "missed": 51,
+    "norm": 0.728,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -855,6 +1695,20 @@
  },
  "M001153": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 900,
+    "congress": 119,
+    "missed": 38,
+    "norm": 0.797,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -869,6 +1723,20 @@
  },
  "M001169": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 890,
+    "congress": 119,
+    "missed": 48,
+    "norm": 0.744,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -883,6 +1751,20 @@
  },
  "M001176": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 929,
+    "congress": 119,
+    "missed": 9,
+    "norm": 0.952,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -898,7 +1780,7 @@
  "M001190": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
-  "retrieved_at": "2026-11-06",
+  "retrieved_at": "2026-12-02",
   "source_url": "https://voteview.com/congress/senate/119",
   "value": {
    "cast": 683,
@@ -911,6 +1793,20 @@
  },
  "M001198": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 930,
+    "congress": 119,
+    "missed": 8,
+    "norm": 0.957,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -925,6 +1821,20 @@
  },
  "M001242": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 933,
+    "congress": 119,
+    "missed": 5,
+    "norm": 0.973,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -939,6 +1849,20 @@
  },
  "M001243": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 912,
+    "congress": 119,
+    "missed": 26,
+    "norm": 0.861,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -953,6 +1877,20 @@
  },
  "M001244": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 917,
+    "congress": 119,
+    "missed": 13,
+    "norm": 0.93,
+    "total": 930
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -967,6 +1905,20 @@
  },
  "O000174": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 887,
+    "congress": 119,
+    "missed": 51,
+    "norm": 0.728,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -981,6 +1933,20 @@
  },
  "P000145": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 904,
+    "congress": 119,
+    "missed": 34,
+    "norm": 0.819,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -995,6 +1961,20 @@
  },
  "P000595": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 910,
+    "congress": 119,
+    "missed": 28,
+    "norm": 0.851,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1009,6 +1989,20 @@
  },
  "P000603": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 897,
+    "congress": 119,
+    "missed": 41,
+    "norm": 0.781,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1023,6 +2017,20 @@
  },
  "R000122": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 930,
+    "congress": 119,
+    "missed": 8,
+    "norm": 0.957,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1037,6 +2045,20 @@
  },
  "R000584": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 908,
+    "congress": 119,
+    "missed": 30,
+    "norm": 0.84,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1052,7 +2074,7 @@
  "R000595": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
-  "retrieved_at": "2026-11-06",
+  "retrieved_at": "2026-12-02",
   "source_url": "https://voteview.com/congress/senate/119",
   "value": {
    "cast": 8,
@@ -1065,6 +2087,20 @@
  },
  "R000605": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 930,
+    "congress": 119,
+    "missed": 8,
+    "norm": 0.957,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1079,6 +2115,20 @@
  },
  "R000608": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 919,
+    "congress": 119,
+    "missed": 19,
+    "norm": 0.899,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1093,6 +2143,20 @@
  },
  "R000618": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 929,
+    "congress": 119,
+    "missed": 9,
+    "norm": 0.952,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1107,6 +2171,20 @@
  },
  "S000033": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 865,
+    "congress": 119,
+    "missed": 73,
+    "norm": 0.611,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1121,6 +2199,20 @@
  },
  "S000148": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 934,
+    "congress": 119,
+    "missed": 4,
+    "norm": 0.979,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1135,6 +2227,20 @@
  },
  "S001150": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 908,
+    "congress": 119,
+    "missed": 30,
+    "norm": 0.84,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1149,6 +2255,20 @@
  },
  "S001181": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 893,
+    "congress": 119,
+    "missed": 45,
+    "norm": 0.76,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1163,6 +2283,20 @@
  },
  "S001184": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 911,
+    "congress": 119,
+    "missed": 27,
+    "norm": 0.856,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1177,6 +2311,20 @@
  },
  "S001194": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 927,
+    "congress": 119,
+    "missed": 11,
+    "norm": 0.941,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1191,6 +2339,20 @@
  },
  "S001198": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 910,
+    "congress": 119,
+    "missed": 28,
+    "norm": 0.851,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1205,6 +2367,20 @@
  },
  "S001203": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 891,
+    "congress": 119,
+    "missed": 47,
+    "norm": 0.749,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1219,6 +2395,20 @@
  },
  "S001208": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 913,
+    "congress": 119,
+    "missed": 25,
+    "norm": 0.867,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1233,6 +2423,20 @@
  },
  "S001217": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 936,
+    "congress": 119,
+    "missed": 2,
+    "norm": 0.989,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1247,6 +2451,20 @@
  },
  "S001227": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 927,
+    "congress": 119,
+    "missed": 11,
+    "norm": 0.941,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1261,6 +2479,20 @@
  },
  "S001232": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 913,
+    "congress": 119,
+    "missed": 25,
+    "norm": 0.867,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1275,6 +2507,20 @@
  },
  "T000250": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 937,
+    "congress": 119,
+    "missed": 1,
+    "norm": 0.995,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1289,6 +2535,20 @@
  },
  "T000278": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 866,
+    "congress": 119,
+    "missed": 72,
+    "norm": 0.616,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1303,6 +2563,20 @@
  },
  "T000476": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 824,
+    "congress": 119,
+    "missed": 114,
+    "norm": 0.392,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1317,6 +2591,20 @@
  },
  "V000128": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 924,
+    "congress": 119,
+    "missed": 14,
+    "norm": 0.925,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1332,7 +2620,7 @@
  "V000137": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
-  "retrieved_at": "2026-11-06",
+  "retrieved_at": "2026-12-02",
   "source_url": "https://voteview.com/congress/senate/119",
   "value": {
    "cast": 1,
@@ -1345,6 +2633,20 @@
  },
  "W000437": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 906,
+    "congress": 119,
+    "missed": 32,
+    "norm": 0.829,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1359,6 +2661,20 @@
  },
  "W000779": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 917,
+    "congress": 119,
+    "missed": 21,
+    "norm": 0.888,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1373,6 +2689,20 @@
  },
  "W000790": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 912,
+    "congress": 119,
+    "missed": 26,
+    "norm": 0.861,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1387,6 +2717,20 @@
  },
  "W000800": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 881,
+    "congress": 119,
+    "missed": 57,
+    "norm": 0.696,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1401,6 +2745,20 @@
  },
  "W000802": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 895,
+    "congress": 119,
+    "missed": 43,
+    "norm": 0.771,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1415,6 +2773,20 @@
  },
  "W000805": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 891,
+    "congress": 119,
+    "missed": 47,
+    "norm": 0.749,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1429,6 +2801,20 @@
  },
  "W000817": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 923,
+    "congress": 119,
+    "missed": 15,
+    "norm": 0.92,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",
@@ -1443,6 +2829,20 @@
  },
  "Y000064": {
   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+  "pending_update": {
+   "note": "Paired and announced positions count as absences; they aren't recorded votes.",
+   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
+   "retrieved_at": "2026-12-02",
+   "source_url": "https://voteview.com/congress/senate/119",
+   "value": {
+    "cast": 930,
+    "congress": 119,
+    "missed": 8,
+    "norm": 0.957,
+    "total": 938
+   },
+   "verified": true
+  },
   "publisher": "Voteview (UCLA), from U.S. Senate roll calls",
   "retrieved_at": "2026-11-06",
   "source_url": "https://voteview.com/congress/senate/119",

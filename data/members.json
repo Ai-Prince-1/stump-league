@@ -155,18 +155,6 @@
   "state": "MD",
   "terms": 1
  },
- "A000383": {
-  "chamber": "senate",
-  "district": null,
-  "fec_ids": [],
-  "first_term_start": "2026-03-24",
-  "govtrack": 457040,
-  "lis": "S440",
-  "name": "Alan Armstrong",
-  "party": "Republican",
-  "state": "OK",
-  "terms": 1
- },
  "B000490": {
   "chamber": "house",
   "district": 2,
@@ -3069,19 +3057,19 @@
   "terms": 4
  },
  "H001082": {
-  "chamber": "house",
-  "district": 1,
+  "chamber": "senate",
+  "district": null,
   "fec_ids": [
    "H8OK01157",
    "S6OK04247"
   ],
   "first_term_start": "2018-11-13",
   "govtrack": 412748,
-  "lis": null,
+  "lis": "S442",
   "name": "Kevin Hern",
   "party": "Republican",
   "state": "OK",
-  "terms": 5
+  "terms": 6
  },
  "H001085": {
   "chamber": "house",
@@ -5163,7 +5151,7 @@
   "name": "Ashley Moody",
   "party": "Republican",
   "state": "FL",
-  "terms": 1
+  "terms": 2
  },
  "M001245": {
   "chamber": "house",
@@ -7060,6 +7048,20 @@
   "name": "Derek Tran",
   "party": "Democrat",
   "state": "CA",
+  "terms": 1
+ },
+ "T000493": {
+  "chamber": "house",
+  "district": 1,
+  "fec_ids": [
+   "H6OK01235"
+  ],
+  "first_term_start": "2026-11-30",
+  "govtrack": 456789,
+  "lis": null,
+  "name": "Kevin Hern",
+  "party": "Republican",
+  "state": "OK",
   "terms": 1
  },
  "U000040": {
